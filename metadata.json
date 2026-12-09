@@ -1,0 +1,6 @@
+{
+  "name": "مستهلك البيانات - Data Consumer",
+  "description": "تطبيق أندرويد (Kotlin + Jetpack Compose + OkHttp + Room) ومحاكي تفاعلي لاختبار استهلاك الإنترنت بتحميل متوازٍ حتى 16 اتصالاً وإيقاف تلقائي عند الحد المحدد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
